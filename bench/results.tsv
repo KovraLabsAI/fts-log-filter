@@ -1,0 +1,6 @@
+case	raw_bytes	digest_bytes	raw_tokens_est	digest_tokens_est	reduction_pct	seconds
+1_unittest_fail	3606	3606	902	902	0.0	0.06
+2_grep_node_modules	6917100	5240	1729275	1310	99.9	1.54
+3_npm_ci_verbose	957	957	240	240	0.0	0.08
+3b_pip_build_verbose	8560	3392	2140	848	60.4	0.08
+4_curl_github_api	174112	3677	43528	920	97.9	0.16
